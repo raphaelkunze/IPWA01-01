@@ -1,0 +1,17 @@
+
+/*Farbe fuer Ueberschrift definieren*/
+.custom-heading {
+    color: #5b9a28 !important;
+}
+
+/*Farbe für globale Navigation*/
+.menue {
+    color: #5b9a28  !important;
+    font-weight: 700;
+}
+
+/*Farbe für globale Navigation Zustand: hover*/
+.menue:hover {
+    color: #757b4a !important;
+    font-weight: 700;
+}

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Co2-Footprint</title>
+
+    <!--Einbindung von CSS-Framework Bootstrap via CDN-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!--Einbindung de Favicon-->
+    <link rel="icon" type="image/png" href="./img/favicon.png">
+
+    <!--Einbindung von eigenen Designelementen durch design.css-->
+    <link rel="stylesheet" href="./css/design.css">
+</head>
+
+<body>
+
+    <!--header-->
+    <!--Globale Navigation-->
+    <div id="menue"></div>
+    <!--Titel und Logo-->
+    <div id="header"></div>
+
+    <!--lokale Navigation-->
+    <div class="text-center my-4">
+        <button class="btn btn-outline-secondary btn-lg px-5 py-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#localNav" aria-controls="localNav">
+        Menü
+        </button>
+    </div>
+
+    <div class="offcanvas offcanvas-start local-offcanvas" tabindex="-1" id="localNav" aria-labelledby="localNavLabel">
+        <div class="offcanvas-header">
+            <h2 class="offcanvas-title h5" id="localNavLabel">Navigation</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Schließen"></button>
+        </div>
+
+        <div class="offcanvas-body p-0">
+            <nav aria-label="Lokale Navigation">
+                <div class="list-group list-group-flush">
+                    <a class="list-group-item list-group-item-action" href="#menue" data-bs-dismiss="offcanvas">Start</a>
+                    <a class="list-group-item list-group-item-action" href="#table1" data-bs-dismiss="offcanvas">Emissionstabelle</a>
+                    <a class="list-group-item list-group-item-action" href="#footer" data-bs-dismiss="offcanvas">Footer</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!--Content Bereich-->
+    <div class="container my-5">
+        <h2 class="mb-4 text-center" id="table1">Emissionstabelle</h2>
+
+        <div class="table-responsive">
+            <!--Filter-Funktion-->
+            <input type="text" id="filter" class="form-control mb-3" placeholder="Tabelle filtern...">
+            <!--Tabelle-->
+            <table class="table table-striped table-bordered table-hover align-middle text-center" id="etabelle">
+                <thead class="table-primary">
+                    <tr>
+                        <th>MtCO2e</th>
+                        <th onclick="sort(1)">Unternehmen</th>
+                        <th onclick="sort(2)">Land</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1839</td>
+                        <td>Aramco</td>
+                        <td>Saudi Arabien</td>
+                    </tr>
+                    <tr>
+                        <td>1548</td>
+                        <td>Coal India</td>
+                        <td>Indien</td>
+                    </tr>
+                    <tr>
+                        <td>1533</td>
+                        <td>CHN Energy</td>
+                        <td>China</td>
+                    </tr>
+                    <tr>
+                        <td>1262</td>
+                        <td>NIOC</td>
+                        <td>Iran</td>
+                    </tr>
+                    <tr>
+                        <td>1228</td>
+                        <td>Jinneng Group</td>
+                        <td>China</td>
+                    </tr>
+                    <tr>
+                        <td>562</td>
+                        <td>Exxon Mobil</td>
+                        <td>USA</td>
+                    </tr>
+                    <tr>
+                        <td>487</td>
+                        <td>Chevron</td>
+                        <td>USA</td>
+                    </tr>
+                    <tr>
+                        <td>418</td>
+                        <td>Shell</td>
+                        <td>Vereinigtes Königreich</td>
+                    </tr>
+                    <tr>
+                        <td>359</td>
+                        <td>TotalEnergies</td>
+                        <td>Frankreich</td>
+                    </tr>
+                    <tr>
+                        <td>347</td>
+                        <td>BP</td>
+                        <td>Vereinigtes Königreich</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!--Footer-->
+    <div id="footer"></div>
+
+
+    <!--JS-Bibliothek von Bootstrap-->
+    <script  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!--Import JS Script mit den JS Funktionen-->
+    <script src="./js/main.js"></script>
+
+     <!--Import der globalen Navigation-->
+    <script src="./js/menue.js"></script>
+
+    <!--Import des footers-->
+    <script src="./js/footer.js"></script>
+
+    <!--Imoport des headers mit Titel und Logo-->
+    <script src="./js/header.js"></script>
+
+</body>
+</html>
